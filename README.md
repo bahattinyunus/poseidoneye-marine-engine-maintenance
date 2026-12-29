@@ -4,9 +4,6 @@
 
 # 🔱 POSEIDONEYE COMMAND CENTER v1.0
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### **Deniz Makine Dairesi İçin Derin Öğrenme Tabanlı Kestirimci Bakım Ekosistemi**
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg?style=for-the-badge&logo=python)](https://www.python.org/)
